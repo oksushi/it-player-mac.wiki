@@ -59,7 +59,7 @@ Drag across a rectangle of notes, hold **Shift** and use the arrows, or mark opp
 | **Option-Q** / **Option-A** | Transpose up / down a semitone. Add **Shift** for an octave. |
 | **Option-U** | Unmark the selection |
 
-**Option-K** in the editor slides volumes across a marked block. To [chop a sample](https://github.com/oksushi/it-player-mac/wiki/Chopping-a-loop), switch to **F3** first.
+**Option-K** in the editor slides volumes across a marked block. To [chop a sample](https://github.com/oksushi/it-player-mac/wiki/Chopping-a-loop), switch to **F3** first. **Option-Y** on **F3** or **F4** opens the [synthesizer](https://github.com/oksushi/it-player-mac/wiki/Synthesizing-a-sound).
 
 ## Files and history
 

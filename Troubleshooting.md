@@ -2,7 +2,7 @@ Start with [Low Orbit.it](https://raw.githubusercontent.com/wiki/oksushi/it-play
 
 ## The app won't open
 
-The [0.3.1 download](https://github.com/oksushi/it-player-mac/releases/tag/v0.3.1) is for Apple silicon Macs running macOS 11 or later. Check **Apple menu → About This Mac** for the chip and macOS version.
+The [0.4.0 download](https://github.com/oksushi/it-player-mac/releases/tag/v0.4.0) is for Apple silicon Macs running macOS 11 or later. Check **Apple menu → About This Mac** for the chip and macOS version.
 
 The app is signed locally and isn't notarized. If macOS says it can't verify the developer, first check where you obtained the app. For a download you trust, see [Apple's instructions for Open Anyway](https://support.apple.com/en-us/102445). On recent systems this option appears in **System Settings → Privacy & Security** after an open attempt. Stop if macOS reports malware or damage.
 

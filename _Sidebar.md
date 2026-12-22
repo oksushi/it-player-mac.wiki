@@ -5,6 +5,7 @@
 - [Write your first song](https://github.com/oksushi/it-player-mac/wiki/Writing-your-first-song)
 - [Samples and instruments](https://github.com/oksushi/it-player-mac/wiki/Samples-and-instruments)
 - [Chop a loop](https://github.com/oksushi/it-player-mac/wiki/Chopping-a-loop)
+- [Synthesize a sound](https://github.com/oksushi/it-player-mac/wiki/Synthesizing-a-sound)
 - [Export and MIDI](https://github.com/oksushi/it-player-mac/wiki/Export-and-MIDI)
 
 **Reference**

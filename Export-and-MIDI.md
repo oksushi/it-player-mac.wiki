@@ -44,6 +44,6 @@ For a connected MIDI keyboard, turn on **MIDI keyboard in**. Stay on **F3** to a
 
 Use one clock source. Leave Sync off in the opposite direction to avoid a feedback loop. The tracker sends clock but doesn't follow incoming tempo. See Ableton's [MIDI settings](https://help.ableton.com/hc/en-us/articles/209774205-Live-s-MIDI-Settings) and [external sync guide](https://help.ableton.com/hc/en-us/articles/209071149-Synchronizing-Live-via-MIDI).
 
-The project tests MIDI messages and the exported files. The [0.3.1 release notes](https://github.com/oksushi/it-player-mac/releases/tag/v0.3.1) flag that the export still needs verification inside Live.
+The project tests MIDI messages and the exported files. The [0.4.0 release notes](https://github.com/oksushi/it-player-mac/releases/tag/v0.4.0) flag that the export still needs verification inside Live.
 
 [Keyboard shortcuts →](https://github.com/oksushi/it-player-mac/wiki/Keyboard-shortcuts)

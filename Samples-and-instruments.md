@@ -19,6 +19,7 @@ Press **Tab** to reach the settings. Choose a field with **Up** or **Down**, adj
 | Reverse the audio or change its level | **Option-G** or **Option-M** |
 | Tune up or down an octave | **Option** with `+` or `-` |
 | Open the [sample chopper](https://github.com/oksushi/it-player-mac/wiki/Chopping-a-loop) | **Option-K** |
+| Open the [synthesizer](https://github.com/oksushi/it-player-mac/wiki/Synthesizing-a-sound), also from Instruments | **Option-Y** |
 
 ## Turn a sample into an instrument
 
@@ -49,4 +50,4 @@ Press **F4** again to reach **Volume**. Repeated presses cycle through **General
 
 Use **Option-O** in the instrument list to save an `.iti` file, or **Command-S** to keep the instrument in your song.
 
-[Chop a loop into playable samples →](https://github.com/oksushi/it-player-mac/wiki/Chopping-a-loop)
+[Chop a loop into playable samples →](https://github.com/oksushi/it-player-mac/wiki/Chopping-a-loop) · [Synthesize a sound →](https://github.com/oksushi/it-player-mac/wiki/Synthesizing-a-sound)
